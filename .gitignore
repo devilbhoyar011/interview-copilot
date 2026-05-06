@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# build output
+dist/
+build/
+
+# system files
+.DS_Store
+Thumbs.db
+
+# secrets
+.env
+.env.example
+.vscode

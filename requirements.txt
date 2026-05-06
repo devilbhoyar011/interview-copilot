@@ -1,0 +1,24 @@
+# Interview Copilot v2 — UPGRADED (no paid APIs)
+
+fastapi
+uvicorn[standard]
+websockets
+python-dotenv
+python-multipart
+
+# LLM — local Ollama
+httpx==0.27.2
+
+# Overlay
+PyQt5
+PyQt5-Qt5
+PyQt5-sip
+
+# Hotkeys
+keyboard
+
+# Packaging
+pyinstaller
+
+# NOTE: Deepgram removed. Web Speech API handles STT in browser.
+# NOTE: OpenAI removed. Ollama handles LLM locally.
