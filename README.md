@@ -79,15 +79,6 @@ interview-copilot/
 
 ---
 
-## 🖥️ Ghost Overlay
-
-The overlay runs as a PyQt5 frameless window with:
-
-- **`WDA_EXCLUDEFROMCAPTURE` (0x11)** — Windows API that tells the DWM compositor to exclude this window from all screen capture APIs
-- Works with: Zoom, Teams, Google Meet, OBS, Windows+Shift+S, PrintScreen
-- **Drag** the title bar to reposition
-- **Resize** with SIZE+ / SIZE− buttons
-
 ### Overlay Controls
 | Button | Action |
 |--------|--------|
@@ -134,20 +125,6 @@ To distribute:
 1. Zip the entire `dist\InterviewCopilot\` folder
 2. User unzips it, drops their `.env` in the same folder as the `.exe`
 3. Double-click `InterviewCopilot.exe`
-
----
-
-## 🔌 Offline / No API Key Mode
-
-**No API keys?** The app runs in demo mode:
-- STT is disabled (no Deepgram key) — mic still captured but not transcribed
-- LLM shows template responses per question type (technical / behavioral / system design)
-
-**Full offline STT (Vosk):**
-1. Download a Vosk model: https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
-2. Unzip to `models/vosk-model-small-en-us-0.15/`
-3. In `.env`: `OFFLINE_STT_ENABLED=true`
-4. Uncomment `vosk` in `requirements.txt`, reinstall
 
 ---
 
